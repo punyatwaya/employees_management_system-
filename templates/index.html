@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Employee Data Entry</title>
+<link rel="stylesheet" href="../static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Employee Management</h2>
+
+    <input type="number" id="id" placeholder="Employee ID">
+
+    <input type="text" id="name" placeholder="Employee Name">
+
+    <select id="gender">
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <input type="email" id="email" placeholder="Email Address" required>
+
+    <select id="department">
+        <option value="">Select Department</option>
+        <option value="HR">HR</option>
+        <option value="IT">IT</option>
+        <option value="Finance">Finance</option>
+        <option value="Marketing">Marketing</option>
+    </select>
+    <input type="number" id="salary" placeholder="Salary">
+
+    <textarea id="address" placeholder="Address"></textarea>
+
+    <div class="buttons">
+        <button class="search" onclick="searchEmployee()">Search</button>
+        <button class="save" onclick="saveEmployee()">Save</button>
+        <button class="modify" onclick="updateEmployee()">Modify</button>
+        <button class="delete" onclick="deleteEmployee()">Delete</button>
+        <button class="clear" onclick="clearForm()">Clear</button>
+        <button class="view" onclick="openViewPage()">View</button>
+    </div>
+
+</div>
+<script src="../static/script.js"></script>
+</body>
+</html>

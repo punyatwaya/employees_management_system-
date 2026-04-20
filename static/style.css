@@ -1,0 +1,124 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background:#3b5f8a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:#0f0f0f;
+    padding:30px;
+    width:400px;
+    border-radius:5px;
+    box-shadow:0 0 10px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+input, select, textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #999;
+    border-radius:4px;
+    box-sizing:border-box;
+}
+
+textarea{
+    height:70px;
+}
+
+.buttons{
+    margin-top:15px;
+    text-align:center;
+}
+
+button{
+    padding:8px 14px;
+    border:none;
+    border-radius:4px;
+    color:white;
+    margin:5px;
+    cursor:pointer;
+}
+
+.search{
+    background:gray;
+}
+
+.save{
+    background:green;
+}
+
+.modify{
+    background:orange;
+}
+
+.delete{
+    background:red;
+}
+
+.clear{
+    background:blue;
+}
+.view{
+    background:green;
+}
+
+.table-container {
+    width: 80%;
+    margin: 40px auto;   
+    text-align: center;
+    background: rgb(103, 138, 33);
+}
+
+.table-container h2 {
+    color: white;
+    font-size: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 15px; /* space between heading and table */
+}
+
+h2{
+    color:white;
+    text-align:center;
+    margin-top:40px;
+    font-size:28px;
+    letter-spacing:1px;
+    width: 100%;
+    /* margin-bottom: 20px; */
+    
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th{
+    background:#2c3e50;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+    color: #ececec;
+}
+
+table, th, td{
+    border:1px solid #ddd;
+}
+
+tr:hover{
+    background: #000;
+}
